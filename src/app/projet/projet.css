@@ -1,0 +1,13 @@
+:host{
+    display: block;
+    height: 400px;
+    width: 400px;
+}
+
+div h3{
+    font-size: 2em;
+}
+
+div p{
+    font-size: 1.2em;
+}

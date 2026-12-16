@@ -1,0 +1,39 @@
+:host{
+    display: block;
+    margin: auto;
+}
+
+#hero > p{
+    display: flex;
+    align-items: center;
+    font-size: 1.2em;
+}
+
+#hero > p::before{
+    font-size: 1.5em;
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    border-style: solid;
+    margin-right: .5em;
+    background-color: var(--princCol);;
+}
+
+#hero h1{
+    max-width: 60%;
+    font-size: 8em;
+}
+
+#hero div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#hero div p{
+    max-width: 60%;
+    font-size: 1.8em;
+}

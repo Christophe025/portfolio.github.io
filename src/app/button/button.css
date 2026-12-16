@@ -1,0 +1,11 @@
+:host{
+
+}
+
+a{
+    background-color: var(--princCol);
+    padding: 12px;
+    text-decoration: none;
+    color: black;
+    font-size: 1.2em;
+}

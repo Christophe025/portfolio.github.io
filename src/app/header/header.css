@@ -1,0 +1,28 @@
+:host{
+    display: block;
+    margin: auto;
+}
+
+nav{
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    font-size: 2em;
+}
+
+nav ul{
+    width: 33%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+nav ul li{
+    list-style: none;
+    font-size: 1.2em;
+}

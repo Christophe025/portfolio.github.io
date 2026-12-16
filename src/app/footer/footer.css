@@ -1,0 +1,44 @@
+:host{
+    display: block;
+    height: 500px;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    background-color: rgb(24, 24, 24);
+    margin-top: auto;
+    color: white;
+}
+
+footer{
+    max-width: 1600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+footer > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+footer div div{
+    margin: 50px;
+    width: 500px;
+}
+
+#hero2 h2{
+    font-size: 4em;
+}
+
+#hero2 p{
+    font-size: 1em;
+    color: var(--princCol);
+}
+
+#apropos h3{
+    color: var(--princCol);
+}
+
+#apropos p{
+    font-size: 1.5em;
+}

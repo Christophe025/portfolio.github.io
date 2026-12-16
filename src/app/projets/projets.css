@@ -1,0 +1,13 @@
+:host{
+    display: block;
+    margin: auto;
+}
+
+section div{
+    display: flex;
+    flex-direction: row;
+}
+
+section h2{
+    font-size: 3em;
+}
