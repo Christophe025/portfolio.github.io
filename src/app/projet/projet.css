@@ -11,3 +11,9 @@ div h3{
 div p{
     font-size: 1.2em;
 }
+
+@media(max-width:800px){
+    :host{
+        width: 100%;
+    }
+}

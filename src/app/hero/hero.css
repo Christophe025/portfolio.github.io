@@ -1,39 +1,85 @@
-:host{
-    display: block;
-    margin: auto;
+@media (min-width:800px){
+
+    :host{
+        display: block;
+        margin: auto;
+    }
+    
+    #hero{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #hero > p{
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        line-height: 1.5em;
+    }
+    
+    #hero > p::before{
+        font-size: 1.5em;
+        content: "";
+        display: inline-block;
+        width: 0.5em;
+        height: 0.5em;
+        border-radius: 50%;
+        border-style: solid;
+        margin-right: .5em;
+        background-color: var(--princCol);;
+    }
+    
+    #hero h1{
+        max-width: 60%;
+        font-size: 128px;
+        line-height: 1.2em;
+    }
+    
+    #hero div{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    #hero > div > p{
+        color: var(--secondCol);
+        max-width: 60%;
+        font-size: 32px;
+        line-height: 1.3;
+    }
 }
 
-#hero > p{
-    display: flex;
-    align-items: center;
-    font-size: 1.2em;
-}
+@media(max-width:800px){
+    #hero > p{
+        width: 100%;
+    }
+    
+    #hero > p::before{
+        font-size: 16px;
+        content: "";
+        display: inline-block;
+        width: 0.5em;
+        height: 0.5em;
+        border-radius: 50%;
+        border-style: solid;
+        margin-right: .5em;
+        background-color: var(--princCol);;
+    }
 
-#hero > p::before{
-    font-size: 1.5em;
-    content: "";
-    display: inline-block;
-    width: 0.5em;
-    height: 0.5em;
-    border-radius: 50%;
-    border-style: solid;
-    margin-right: .5em;
-    background-color: var(--princCol);;
-}
+    #hero h1{
+        font-size: 80px;
+        line-height: 1.2em;
+    }
 
-#hero h1{
-    max-width: 60%;
-    font-size: 8em;
-}
+    #hero div{
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+    }
 
-#hero div{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-}
-
-#hero div p{
-    max-width: 60%;
-    font-size: 1.8em;
+    #hero div p{
+        font-size: 24px;
+        line-height: 1.5em;
+    }
 }

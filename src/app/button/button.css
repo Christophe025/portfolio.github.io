@@ -1,5 +1,6 @@
 :host{
-
+    display: block;
+    margin: auto;
 }
 
 a{
@@ -7,5 +8,6 @@ a{
     padding: 12px;
     text-decoration: none;
     color: black;
-    font-size: 1.2em;
+    font-size: 24px;
+    margin: auto;
 }

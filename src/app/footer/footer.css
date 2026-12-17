@@ -1,44 +1,88 @@
-:host{
-    display: block;
-    height: 500px;
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    background-color: rgb(24, 24, 24);
-    margin-top: auto;
-    color: white;
+@media(min-width:800px){
+    
+    :host{
+        display: block;
+        height: 600px;
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        background-color: var(--secondCol);
+        margin-top: auto;
+        color: white;
+    }
+    
+    footer{
+        max-width: 1600px;
+        height: 100%;
+        margin: auto;
+        padding-left: var(--large);
+        padding-right: var(--large);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    footer > div{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    footer div div{
+    
+        width: 500px;
+    }
+    
+    #hero2 p{
+        font-size: 24px;
+        line-height: 1.5em;
+        color: var(--princCol);
+    }
+    
+    #hero2 h2{
+        font-size: 64px;
+        line-height: 1.2em;
+    }
+    
+    #apropos{
+        display: flex;
+        flex-direction: column;
+        gap: var(--small);
+    }
+    
+    #apropos h3{
+        color: var(--princCol);
+        font-size: 24px;
+    }
+    
+    #apropos p{
+        font-size: 24px;
+        line-height: 1.5em;
+    }
+    
+    footer div:nth-of-type(2){
+        font-size: 16px;
+    }
 }
 
-footer{
-    max-width: 1600px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-}
+@media(max-Width:800px){
+    :host{
+        display: block;
+        background-color: var(--secondCol);
+        margin-left: calc(50% - 50dvw);
+        width: 100dvw;
+        margin-top: auto;
+        color: white;
+    }
 
-footer > div{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-}
+    footer{
+        width: 100%;
+    }
 
-footer div div{
-    margin: 50px;
-    width: 500px;
-}
-
-#hero2 h2{
-    font-size: 4em;
-}
-
-#hero2 p{
-    font-size: 1em;
-    color: var(--princCol);
-}
-
-#apropos h3{
-    color: var(--princCol);
-}
-
-#apropos p{
-    font-size: 1.5em;
+    footer div{
+        height: 600px;
+        width: 90%;
+        margin: auto;
+        margin-top: var(--large);
+        margin-bottom: var(--large);
+    }
 }

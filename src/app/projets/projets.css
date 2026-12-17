@@ -11,3 +11,9 @@ section div{
 section h2{
     font-size: 3em;
 }
+
+@media(max-width:800px){
+    section div{
+        flex-direction: column;
+    }
+}
